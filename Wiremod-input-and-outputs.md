@@ -2,7 +2,7 @@ This list below will tell you about the functionalities of the Wiremod input and
 
 ## Wiremod download:
 - http://www.wiremod.com/
-- [GitHub](https://github.com/wiremod/wire)[github.com]
+- [GitHub](https://github.com/wiremod/wire)
 - [Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=160250458)
 
 ## Inputs:
