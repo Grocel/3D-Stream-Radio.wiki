@@ -1,11 +1,11 @@
 This list below will tell you about the functionalities of the Wiremod input and outputs of the radio entity. Keep in mind that it is not a tutorial, so it requires some of knowledge of Wiremod in general. If you are new to Wiremod, you should become familiar with the basic mechanics of Wiremod first. I also recommend to know some stuff about E2 as well.
 
-## Wiremod download:
+## Wiremod download
 - http://www.wiremod.com/
 - [GitHub](https://github.com/wiremod/wire)
 - [Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=160250458)
 
-## Inputs:
+## Inputs
 
 - Play [NORMAL]
   - Plays a stream when on 1 or greater else stop playing.
@@ -38,7 +38,7 @@ This list below will tell you about the functionalities of the Wiremod input and
   - Set the master radio entity to synchronize from.
   - See section "Connecting radios together".
 
-## Outputs:
+## Outputs
 
 - Play [NORMAL]
   - Returns 1 when in playing mode or 0 when not.
@@ -100,7 +100,7 @@ This list below will tell you about the functionalities of the Wiremod input and
 
 The radio entity supports Wirelinks, including the entity:wirelink() function in E2.
 
-## Advanced Outputs (needs GM_BASS3):
+## Advanced Outputs (needs GM_BASS3)
 
 - Playing [NORMAL] (Adv. Output)
   - Returns 1 when playing serverside or 0 when not.
@@ -135,7 +135,7 @@ Usage:
 - Creating a cycle or a connection to itself disables the synchronization for all involved radios.
 - The volume, radius and 3D sound are not synchronized by intention and can still be changed.
 
-## GM_BASS3:
+## What is GM_BASS3?
 
 It is an optional binary module for server (Advanced Wiremod Outputs) and client.
 
