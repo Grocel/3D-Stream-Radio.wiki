@@ -93,12 +93,32 @@ This list below will tell you about the functionalities of the Wiremod input and
 - Advanced Outputs [NORMAL]
   - It returns 1 if you can use the outputs below (called "Advanced Outputs"), otherwise returns 0.
   - Only active when enabled via the Streamradio tool.
-  - It will be always off when gm_bass3 is not installed on the server.
-  - It is off when the count of radios with advanced outputs enabled exceed the ConVar "sv_streamradio_max_spectrums".
+  - It will be always off when GM_BASS3 is not installed on the server.
+  - It is off when the count of radios with advanced outputs enabled exceed the ConVar `sv_streamradio_max_spectrums`.
 
 ## Wirelink
 
 The radio entity supports Wirelinks, including the entity:wirelink() function in E2.
+
+## Advanced Outputs (needs GM_BASS3):
+
+- Playing [NORMAL] (Adv. Output)
+  - Returns 1 when playing serverside or 0 when not.
+- Loading [NORMAL] (Adv. Output)
+  - Returns 1 when loading serverside or 0 when not.
+- Tag [ARRAY] (Adv. Output)
+  - This is disabled at the moment (WIP)
+  - Returns an array of 5 strings. These strings are the stream tags.
+- Codec [ARRAY] (Adv. Output)
+  - Returns an array of 2 numbers and a string.
+  - The first number is the sample rate, second is the sample size and the string is the format.
+- Spectrum [ARRAY] (Adv. Output)
+  - Returns an array of 128 numbers, these go from 0 to 1. This is the FFT sound spectrum.
+  - The first value of the array is set to "Standby mode: Connect to this Output to activate it." when it is not connected.
+  - In the GMod Wiki there are some tips for further processing FFT data.
+- Sound level [NORMAL] (Adv. Output)
+  - Returns the sound level, it goes from 0 to 1.
+  - In the GMod Wiki there are some tips for further processing the sound level value.
 
 ## Connecting radios together
 
@@ -115,7 +135,7 @@ Usage:
 - Creating a cycle or a connection to itself disables the synchronization for all involved radios.
 - The volume, radius and 3D sound are not synchronized by intention and can still be changed.
 
-## Gm_bass3:
+## GM_BASS3:
 
 It is an optional binary module for server (Advanced Wiremod Outputs) and client.
 
