@@ -116,5 +116,7 @@ Usage:
 - The volume, radius and 3D sound are not synchronized by intention and can still be changed.
 
 ## Gm_bass3:
+
 It is an optional binary module for server (Advanced Wiremod Outputs) and client.
+
 https://github.com/Grocel/GMod_Modules/tree/master/gm_bass3
