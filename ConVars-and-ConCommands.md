@@ -3,7 +3,7 @@ This list below descriptes the ConVars and ConCommands of this addon for server 
 
 ## Server
 
-### ConCommand
+### ConCommands
 
 `sv_streamradio_cacheclear`
   - Clears the file cache on the server side.
@@ -30,7 +30,7 @@ This list below descriptes the ConVars and ConCommands of this addon for server 
 `sv_streamradio_url_whitelist_reload`
   - Reloads the whitelist from installed playlists.
 
-### ConVar
+### ConVars
 
 `sbox_maxstreamradio <number>`
   - Set the maximum count of radios that can be spawned per player.
@@ -45,12 +45,12 @@ This list below descriptes the ConVars and ConCommands of this addon for server 
 `sv_streamradio_playlist_filesystem_backlist <list>`
   - Set the list playlist filesystems to be disabled by type, name or id. Empty by default.
   - Entries are seperated by pipe ('|') or comma (',').
-  - See info_streamradio_playlist_filesystem_list for details.
+  - Enter `info_streamradio_playlist_filesystem_list` for details.
 
 `sv_streamradio_rebuildplaylists_community_auto 0/1/2`
   - Set how the community playlists are rebuild on game start.
     - 0 = Off, 1 = Rebuild only, 2 = Delete and rebuild,
-    - Default: 1
+    - Default: 2
   - If it's active then you can no longer save or change playlist files in the community folder. This is to prevent confusion and data loss on game start.
   - Also see: [Cummunity submissions](http://steamcommunity.com/workshop/filedetails/discussion/246756300/537402115092833733/)
 
@@ -61,44 +61,53 @@ This list below descriptes the ConVars and ConCommands of this addon for server 
 
 ## Client
 
+### ConCommands
+
 `cl_streamradio_mute 0/1`
   - Mutes all radios when set to 1.
-  - Default: 0
+    - Default: 0
   - _Do not confuse with `streamradio_mute`, that is a toolgun setting for spawning radio._
 
 `cl_streamradio_mutedistance <number>`
   - Mutes all radios which are further away than the given units.
-  - Min: 500, Max: 5000, Default: 2000
+    - Min: 500, Max: 5000
+    - Default: 2000
 
 `cl_streamradio_drawdistance <number>`
   - Stops redrawing on radios which are further away than the given units.
-  - Min: 400, Max: 4000, Default: 1000
+    - Min: 400, Max: 4000
+    - Default: 1000
 
 `cl_streamradio_spectrumdistance <number>`
   - Stops FFT spectrum redrawing on radios which are further away than the given units.
-  - Min: 250, Max: 2500, Default: 500
+    - Min: 250, Max: 2500
+    - Default: 500
 
 `cl_streamradio_showcursor 0/1`
   - Enables the cursor in the GUI when set to 1.
-  - Default: 0
+    - Default: 0
 
 `cl_streamradio_no3dsound 0/1`
   - Disables 3D sound for all radios when set to 1.
-  - Default: 0
+    - Default: 0
+
+`cl_streamradio_volume`
+  - Set the global volume factor for all radios.
+    - Min: 0, Max: 10
+    - Default: 1
+ - _Do not confuse with `streamradio_volume`, that is a toolgun setting for spawning radio._
+
+`cl_streamradio_coveredvolume`
+  - Set the volume factor of radios that are behind walls.
+    - Min: 0, Max: 1
+  - Default: 0.33
+
+### ConVars
 
 ConCommand `cl_streamradio_playlisteditor`
   - Opens the playlist editor.
   - Has `+/-cl_streamradio_playlisteditor` for key bindings.
   - Admin only.
-
-ConVar `cl_streamradio_volume`
-  - Set the global volume factor for all radios.
-  - Default: 1, Min: 0, Max: 1 or 10
- - _Do not confuse with `streamradio_volume`, that is a toolgun setting for spawning radio._
-
-ConVar `cl_streamradio_coveredvolume`
-  - Set the volume factor of radios that are behind walls.
-  - Default: 0.33, Min: 0, Max: 1
 
 ConCommand `cl_streamradio_cacheclear`
   - Clears the file cache on the client side.
