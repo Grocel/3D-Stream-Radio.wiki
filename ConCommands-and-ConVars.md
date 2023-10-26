@@ -85,9 +85,10 @@ ___
   - Also see: [Cummunity submissions](http://steamcommunity.com/workshop/filedetails/discussion/246756300/537402115092833733/)
 
 - `sv_streamradio_url_whitelist_enable 0/1`
-  - Disables or enables the Stream URL whitelist. When enabled only URLs listed in playlists can be played. DATA SECURITY: Keep it enabled for better server security.
+  - Disables or enables the Stream URL whitelist. When enabled only URLs listed in playlists can be played.
     - 1 = Enable, 0 = Disable
     - Default: 1
+  **- DATA SECURITY: Keep it enabled for better server security.**
 
 ### Client
 
