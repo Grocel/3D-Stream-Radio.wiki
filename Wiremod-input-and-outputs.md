@@ -96,10 +96,6 @@ This list below will tell you about the functionalities of the Wiremod input and
   - It will be always off when GM_BASS3 is not installed on the server.
   - It is off when the count of radios with advanced outputs enabled exceed the ConVar `sv_streamradio_max_spectrums`.
 
-## Wirelink
-
-The radio entity supports Wirelinks, including the entity:wirelink() function in E2.
-
 ## Advanced Outputs (needs GM_BASS3)
 
 - Playing [NORMAL] (Adv. Output)
@@ -119,6 +115,10 @@ The radio entity supports Wirelinks, including the entity:wirelink() function in
 - Sound level [NORMAL] (Adv. Output)
   - Returns the sound level, it goes from 0 to 1.
   - In the GMod Wiki there are some tips for further processing the sound level value.
+
+## Wirelink
+
+The radio entity supports Wirelinks, including the entity:wirelink() function in E2.
 
 ## Connecting radios together
 
