@@ -1,10 +1,11 @@
 This list below descriptes the ConVars and ConCommands of this addon for server and client. Using them requires you to know how to use the console of source games. All serverside commands are admin only and have to be entered on the server via direct access, remote tools, RCON or admin mods.
 
+
 ## Server
 
 ConVar `sbox_maxstreamradio <number>`
   - Set the maximum count of radios that can be spawned per player.
-  - Default: 20
+  - Default: 5
 
 ConVar `sv_streamradio_url_whitelist_enable 0/1`
   - Disables or enables the Stream URL whitelist. When enabled only URLs listed in playlists can be played. DATA SECURITY: Keep it enabled for better server security.
@@ -17,14 +18,14 @@ ConVar `sv_streamradio_max_spectrums <number>`
 ConCommand `sv_streamradio_rebuildplaylists`
   - Recreates the default playlists.
 
-ConVar `sv_streamradio_resetplaylists`
+ConCommand `sv_streamradio_resetplaylists`
   - Deletes ALL of the playlists and recreates the default ones.
 
-ConVar `sv_streamradio_rebuildplaylists_community`
+ConCommand `sv_streamradio_rebuildplaylists_community`
   - Recreates the default playlists inside the community folder.
   - Also see: [Cummunity submissions](http://steamcommunity.com/workshop/filedetails/discussion/246756300/537402115092833733/)
 
-ConVar `sv_streamradio_resetplaylists_community`
+ConCommand `sv_streamradio_resetplaylists_community`
   - Deletes all playlists inside the community folder and recreates the default ones.
   - Also see: [Cummunity submissions](http://steamcommunity.com/workshop/filedetails/discussion/246756300/537402115092833733/)
 
@@ -38,9 +39,23 @@ ConVar `sv_streamradio_playlist_filesystem_backlist <list>`
   - Entries are seperated by pipe ('|') or comma (',').
   - See info_streamradio_playlist_filesystem_list for details.
 
-## CLIENT
+ConCommand `sv_streamradio_cacheclear`
+  - Clears the file cache on the server side.
+  - _Needs gm_bass3 installed on the server to work._
+
+ConCommand `sv_streamradio_playlisteditor_reset`
+  - Resets the playlist editor.
+  - Can be used to make it usable again when it was stuck after errors etc.
+
+ConCommand `sv_streamradio_url_whitelist_reload`
+  - Reloads the whitelist from installed playlists.
+
+## Client
+
 ConVar `cl_streamradio_mute 0/1`
-  - Mutes all radios when set to 1. Default: 0
+  - Mutes all radios when set to 1.
+  - Default: 0
+  - _Do not confuse with `streamradio_mute`, that is a toolgun setting for spawning radio._
 
 ConVar `cl_streamradio_mutedistance <number>`
   - Mutes all radios which are further away than the given units.
@@ -62,15 +77,35 @@ ConVar `cl_streamradio_no3dsound 0/1`
   - Disables 3D sound for all radios when set to 1.
   - Default: 0
 
-ConVar `cl_streamradio_playlisteditor`
+ConCommand `cl_streamradio_playlisteditor`
   - Opens the playlist editor.
+  - Has `+/-cl_streamradio_playlisteditor` for key bindings.
   - Admin only.
 
 ConVar `cl_streamradio_volume`
   - Set the global volume factor for all radios.
   - Default: 1, Min: 0, Max: 1 or 10
+ - _Do not confuse with `streamradio_volume`, that is a toolgun setting for spawning radio._
 
 ConVar `cl_streamradio_coveredvolume`
   - Set the volume factor of radios that are behind walls.
   - Default: 0.33, Min: 0, Max: 1
 
+ConCommand `cl_streamradio_cacheclear`
+  - Clears the file cache on the client side.
+
+## Shared
+
+ConVar `info_streamradio_errorcode <number|string>`
+  - Prints information of the given error code/name.
+
+ConVar `info_streamradio_playlist_filesystem_list`
+  - Shows a list of loaded playlist filesystems.
+
+ConCommand `debug_streamradio_dump_nwstringtable`
+  - Dumps the network string table in context to the addon.
+  - Developer ConCommand. Admin only. Needs `sv_cheats 1` on client.
+
+ConCommand `debug_streamradio_dump_nwstringtable_code`
+  - Dumps `AddNetworkString` code for pasting into `lua\streamradio_core\net.lua`, useful developing this addon.
+  - Developer ConCommand. Admin only. Needs `sv_cheats 1` on client.
