@@ -1,9 +1,9 @@
 This list below will tell you about the functionalities of the Wiremod input and outputs of the radio entity. Keep in mind that it is not a tutorial, so it requires some of knowledge of Wiremod in general. If you are new to Wiremod, you should become familiar with the basic mechanics of Wiremod first. I also recommend to know some stuff about E2 as well.
 
 ## Wiremod download:
-http://www.wiremod.com/
-[GitHub](https://github.com/wiremod/wire)[github.com]
-[Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=160250458)
+- http://www.wiremod.com/
+- [GitHub](https://github.com/wiremod/wire)[github.com]
+- [Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=160250458)
 
 ## Inputs:
 
