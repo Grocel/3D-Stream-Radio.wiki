@@ -64,7 +64,7 @@ http://www.wiremod.com/
 
 - Length [NORMAL]
   - Returns the stream length as seconds.
-  - -1 = Endless
+  - A value of -1 means endless stream.
 
 - Ended [NORMAL]
   - Returns 1 when the stream has ended.
