@@ -1,9 +1,9 @@
 This list below descriptes the ConVars and ConCommands of this addon for server and client. Using them requires you to know how to use the console of source games. All serverside commands are admin only and have to be entered on the server via direct access, remote tools, RCON or admin mods.
 
 
-## Server
+## ConCommands
 
-### ConCommands
+### Server
 
 `sv_streamradio_cacheclear`
   - Clears the file cache on the server side.
@@ -30,7 +30,37 @@ This list below descriptes the ConVars and ConCommands of this addon for server 
 `sv_streamradio_url_whitelist_reload`
   - Reloads the whitelist from installed playlists.
 
-### ConVars
+### Client
+
+`cl_streamradio_playlisteditor`
+  - Opens the playlist editor.
+  - Has `+/-cl_streamradio_playlisteditor` for key bindings.
+  - Admin only.
+
+`cl_streamradio_cacheclear`
+  - Clears the file cache on the client side.
+
+### Shared
+
+`debug_streamradio_dump_nwstringtable`
+  - Dumps the network string table in context to the addon.
+  - Developer ConCommand. Admin only. Needs `sv_cheats 1` on client.
+
+`debug_streamradio_dump_nwstringtable_code`
+  - Dumps `AddNetworkString` code for pasting into `lua\streamradio_core\net.lua`, useful developing this addon.
+  - Developer ConCommand. Admin only. Needs `sv_cheats 1` on client.
+
+`info_streamradio_errorcode <number|string>`
+  - Prints information of the given error code/name.
+
+`info_streamradio_playlist_filesystem_list`
+  - Shows a list of loaded playlist filesystems.
+
+___
+
+## ConVars
+
+### Server
 
 `sbox_maxstreamradio <number>`
   - Set the maximum count of radios that can be spawned per player.
@@ -38,7 +68,7 @@ This list below descriptes the ConVars and ConCommands of this addon for server 
 
 `sv_streamradio_max_spectrums <number>`
   - Sets the maximum count of radios that can have advanced wire outputs such as FFT spectrum or song tags.
-    - -1 = Infinite, 0 = Off,
+    - -1 = Infinite, 0 = Off
     - Default: 5
   - _Needs gm_bass3 installed on the server to work._
 
@@ -49,43 +79,66 @@ This list below descriptes the ConVars and ConCommands of this addon for server 
 
 `sv_streamradio_rebuildplaylists_community_auto 0/1/2`
   - Set how the community playlists are rebuild on game start.
-    - 0 = Off, 1 = Rebuild only, 2 = Delete and rebuild,
+    - 0 = Off, 1 = Rebuild only, 2 = Delete and rebuild
     - Default: 2
   - If it's active then you can no longer save or change playlist files in the community folder. This is to prevent confusion and data loss on game start.
   - Also see: [Cummunity submissions](http://steamcommunity.com/workshop/filedetails/discussion/246756300/537402115092833733/)
 
 `sv_streamradio_url_whitelist_enable 0/1`
   - Disables or enables the Stream URL whitelist. When enabled only URLs listed in playlists can be played. DATA SECURITY: Keep it enabled for better server security.
-    - 1 = Enable, 0 = Disable,
+    - 1 = Enable, 0 = Disable
     - Default: 1
 
-## Client
+### Client
 
-### ConCommands
+`cl_streamradio_bass3_enable 0/1`
+  - When set to 1, it uses GM_BASS3 if installed on client and allowed on the server.
+    - Default: 1
+
+`cl_streamradio_coveredvolume`
+  - Set the volume factor of radios that are behind walls.
+    - Min: 0, Max: 1
+    - Default: 0.33
+
+`cl_streamradio_drawdistance <number>`
+  - Stops GUIs drawing on radios which are further away than the given distance units.
+    - Min: 400, Max: 4000
+    - Default: 1000
+
+`cl_streamradio_enable_cursor 0/1`
+  - Shows the cursor on radio GUIs when set to 1.
+    - Default: 1
+
+`cl_streamradio_hidegui 0/1`
+  - Disables the drawing of GUIs for all radios when set to 1.
+    - Default: 0
 
 `cl_streamradio_mute 0/1`
   - Mutes all radios when set to 1.
     - Default: 0
   - _Do not confuse with `streamradio_mute`, that is a toolgun setting for spawning radio._
 
+`cl_streamradio_mute_foreign 0/1`
+  - Mutes all radios from other players when set to 1.
+    - Default: 0
+
 `cl_streamradio_mutedistance <number>`
   - Mutes all radios which are further away than the given units.
     - Min: 500, Max: 5000
     - Default: 2000
 
-`cl_streamradio_drawdistance <number>`
-  - Stops redrawing on radios which are further away than the given units.
-    - Min: 400, Max: 4000
-    - Default: 1000
+`cl_streamradio_muteunfocused 0/1`
+  - Mutes all radios when the game is not in focus if set to 1.
+    - Default: 0
+
+`cl_streamradio_no3dsound 0/1`
+  - Disables 3D sound for all radios when set to 1.
+    - Default: 0
 
 `cl_streamradio_spectrumdistance <number>`
   - Stops FFT spectrum redrawing on radios which are further away than the given units.
     - Min: 250, Max: 2500
     - Default: 500
-
-`cl_streamradio_showcursor 0/1`
-  - Enables the cursor in the GUI when set to 1.
-    - Default: 0
 
 `cl_streamradio_no3dsound 0/1`
   - Disables 3D sound for all radios when set to 1.
@@ -97,33 +150,7 @@ This list below descriptes the ConVars and ConCommands of this addon for server 
     - Default: 1
  - _Do not confuse with `streamradio_volume`, that is a toolgun setting for spawning radio._
 
-`cl_streamradio_coveredvolume`
-  - Set the volume factor of radios that are behind walls.
-    - Min: 0, Max: 1
-  - Default: 0.33
-
-### ConVars
-
-ConCommand `cl_streamradio_playlisteditor`
+`cl_streamradio_playlisteditor`
   - Opens the playlist editor.
   - Has `+/-cl_streamradio_playlisteditor` for key bindings.
   - Admin only.
-
-ConCommand `cl_streamradio_cacheclear`
-  - Clears the file cache on the client side.
-
-## Shared
-
-ConVar `info_streamradio_errorcode <number|string>`
-  - Prints information of the given error code/name.
-
-ConVar `info_streamradio_playlist_filesystem_list`
-  - Shows a list of loaded playlist filesystems.
-
-ConCommand `debug_streamradio_dump_nwstringtable`
-  - Dumps the network string table in context to the addon.
-  - Developer ConCommand. Admin only. Needs `sv_cheats 1` on client.
-
-ConCommand `debug_streamradio_dump_nwstringtable_code`
-  - Dumps `AddNetworkString` code for pasting into `lua\streamradio_core\net.lua`, useful developing this addon.
-  - Developer ConCommand. Admin only. Needs `sv_cheats 1` on client.
