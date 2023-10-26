@@ -119,4 +119,4 @@ Usage:
 
 It is an optional binary module for server (Advanced Wiremod Outputs) and client.
 
-https://github.com/Grocel/GMod_Modules/tree/master/gm_bass3
+[GM_BASS3 Download](https://github.com/Grocel/GMod_Modules/tree/master/gm_bass3)
