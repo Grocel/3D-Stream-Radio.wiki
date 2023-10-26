@@ -27,7 +27,7 @@ This list below descriptes the ConVars and ConCommands of this addon for server 
   - Deletes all playlists inside the community folder and recreates the default ones.
   - Also see: [Cummunity submissions](http://steamcommunity.com/workshop/filedetails/discussion/246756300/537402115092833733/)
 
-`sv_streamradio_url_whitelist_reload`
+- `sv_streamradio_url_whitelist_reload`
   - Reloads the whitelist from installed playlists.
 
 ### Client
@@ -161,7 +161,7 @@ ___
   - Set the global volume factor for all radios.
     - Min: 0, Max: 10
     - Default: 1
- - _Do not confuse with `streamradio_volume`, that is a toolgun setting for spawning radio._
+  - _Do not confuse with `streamradio_volume`, that is a toolgun setting for spawning radio._
 
 - `cl_streamradio_rendertarget 0/1`
   - Enable rendertargets for drawing radio GUIs when set to 1. Disable this if you see graphics glitches.
