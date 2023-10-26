@@ -1,4 +1,4 @@
-This list below descriptes the ConVars and ConCommands of this addon for server and client. Using them requires you to know how to use the console of source games. All serverside commands are admin only and have to be entered on the server via direct access, remote tools, RCON or admin mods.
+This list below description the ConVars and ConCommands of this addon for server and client. Using them requires you to know how to use the console of source games. All server side commands are admin only and have to be entered on the server via direct access, remote tools, RCON or admin mods.
 
 
 ## ConCommands
@@ -66,9 +66,16 @@ ___
   - Set the maximum count of radios that can be spawned per player.
     - Default: 5
 
+- `sv_streamradio_bass3_allow_client 0/1`
+  - Allows connected clients to use GM_BASS3 when set to 1. Overrides `cl_streamradio_bass3_enable`.
+    - Default: 1
+
+- `sv_streamradio_bass3_enable 0/1`
+  - Use GM_BASS3 on the server if installed and when the ConVar is set to 1.
+    - Default: 1
+
 - `sv_streamradio_max_spectrums <number>`
   - Sets the maximum count of radios that can have advanced wire outputs such as FFT spectrum or song tags.
-    - -1 = Infinite, 0 = Off
     - Default: 5
   - _Needs gm_bass3 installed on the server to work._
 
