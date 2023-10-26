@@ -95,7 +95,7 @@ ___
   - When set to 1, it uses GM_BASS3 if installed on client and allowed on the server.
     - Default: 1
 
-`cl_streamradio_coveredvolume`
+`cl_streamradio_coveredvolume <number>`
   - Set the volume factor of radios that are behind walls.
     - Min: 0, Max: 1
     - Default: 0.33
@@ -111,6 +111,10 @@ ___
 
 `cl_streamradio_hidegui 0/1`
   - Disables the drawing of GUIs for all radios when set to 1.
+    - Default: 0
+
+`cl_streamradio_hidespectrumbars 0/1`
+  - Disables the drawing of FFT spectrums for all radios when set to 1.
     - Default: 0
 
 `cl_streamradio_mute 0/1`
@@ -135,22 +139,30 @@ ___
   - Disables 3D sound for all radios when set to 1.
     - Default: 0
 
+`cl_streamradio_spectrumbars <number>`
+  - Sets the max count of FFT spectrum bars on radios. Higher amounts can decrease performance.
+    - Min: 8, Max: 2048
+    - Default: 128
+
 `cl_streamradio_spectrumdistance <number>`
-  - Stops FFT spectrum redrawing on radios which are further away than the given units.
+  - Stops FFT spectrum drawing on radios which are further away than the given distance units.
     - Min: 250, Max: 2500
     - Default: 500
 
-`cl_streamradio_no3dsound 0/1`
-  - Disables 3D sound for all radios when set to 1.
-    - Default: 0
-
-`cl_streamradio_volume`
+`cl_streamradio_volume <number>`
   - Set the global volume factor for all radios.
     - Min: 0, Max: 10
     - Default: 1
  - _Do not confuse with `streamradio_volume`, that is a toolgun setting for spawning radio._
 
-`cl_streamradio_playlisteditor`
-  - Opens the playlist editor.
-  - Has `+/-cl_streamradio_playlisteditor` for key bindings.
-  - Admin only.
+`cl_streamradio_rendertarget 0/1`
+  - Enable rendertargets for drawing radio GUIs when set to 1. Disable this if you see graphics glitches.
+    - Default: 1
+
+`cl_streamradio_rendertarget_fps <number>`
+  - Sets the max FPS of rendertargets. Higher amounts can decrease performance.
+    - Min: 5, Max: 300
+    - Default: 40
+
+
+
