@@ -88,7 +88,7 @@ ___
   - Disables or enables the Stream URL whitelist. When enabled only URLs listed in playlists can be played.
     - 1 = Enable, 0 = Disable
     - Default: 1
-  **- DATA SECURITY: Keep it enabled for better server security.**
+  - **DATA SECURITY: Keep it enabled for better server security. Only turn it off if you know what you are doing!**
 
 ### Client
 
