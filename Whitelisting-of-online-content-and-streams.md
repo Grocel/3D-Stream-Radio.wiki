@@ -14,10 +14,7 @@ This protection will help against these (not limited to) threats:
 The built-in protection only applies to this radio addon, not any other addon you might have installed.
 
 ## Who can change the whitelist?
-Only admins on the server can change it for their server. This includes adding, deleting or changing entries, including stock ones.
-
-### CFC Client HTTP Whitelist
-In addition when the CFC Client HTTP Whitelist is installed, the client can change the settings for their own client. Please refer to the documentation of that addon for details. Server owners can put additional server level whitelist entries in this CFC Client HTTP Whitelist as well.
+Only admins on the server can change it for their server. This includes adding, deleting or changing entries. This also works for included stock playlist entries.
 
 ## How to change the whitelist
 You change it by editing the playlist files.
@@ -27,8 +24,13 @@ This can be done in these ways:
 - Use the quick whitelist options. Changes apply immediately.
 - Edit the playlists manually. Changes do not apply immediately. Needs `sv_streamradio_url_whitelist_reload` to be run or a server restart to take effect.
 
+### CFC Client HTTP Whitelist
+In addition when the CFC Client HTTP Whitelist is installed, the client can change the settings for their own client. Please refer to the documentation of that addon for details. Server owners can put additional server level whitelist entries in this CFC Client HTTP Whitelist as well.
+
+Remember playlist entries added to the radio addon, do not and can not extend the whitelist from the CFC addon. 
+
 ## Does it support wildcards or patterns?
-No, it doesn't. It only supports direct URL entries. Please use CFC Client HTTP Whitelist, if you need more advanced whitelisting features.
+No, it doesn't. It only supports direct URL entries. Please use CFC Client HTTP Whitelist, if you need more advanced whitelisting features. Make sure you have read its documentation before using it.
 
 ## Can this be disabled?
 Yes, but I would not recommend to do so. The ConVar is: `sv_streamradio_url_whitelist_enable 0/1`
@@ -38,6 +40,8 @@ No, I will not remove it from this addon. It is here to stay. Please don't ask m
 
 ## What is CFC Client HTTP Whitelist?
 CFC Client HTTP Whitelist (in short "CFC Whitelist") is a third party addon for protection against potential or dangerous HTTP requests. It applies its protection on every addon you might have installed, not this radio addon. This radio addon does not ship with this security addon, but it officially supports it. The radio addon does not and MUST NOT change CFC Whitelist's settings. So please refer to the documentation of the CFC Whitelist addon if you need to change something about it.
+
+You can get it here: https://github.com/CFC-Servers/cfc_cl_http_whitelist
 
 ## Does it work with CFC Client HTTP Whitelist?
 Yes.
