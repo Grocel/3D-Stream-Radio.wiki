@@ -18,14 +18,14 @@ This list below description the ConVars and ConCommands of this addon for server
 
 - `sv_streamradio_rebuildplaylists_community`
   - Recreates the default playlists inside the community folder.
-  - Also see: [Cummunity submissions](http://steamcommunity.com/workshop/filedetails/discussion/246756300/537402115092833733/)
+  - Also see: [Community submissions](http://steamcommunity.com/workshop/filedetails/discussion/246756300/537402115092833733/)
 
 - `sv_streamradio_resetplaylists`
   - Deletes ALL of the playlists and recreates the default ones.
 
 - `sv_streamradio_resetplaylists_community`
   - Deletes all playlists inside the community folder and recreates the default ones.
-  - Also see: [Cummunity submissions](http://steamcommunity.com/workshop/filedetails/discussion/246756300/537402115092833733/)
+  - Also see: [Community submissions](http://steamcommunity.com/workshop/filedetails/discussion/246756300/537402115092833733/)
 
 - `sv_streamradio_url_whitelist_reload`
   - Reloads the whitelist from installed playlists.
@@ -87,7 +87,7 @@ This list below description the ConVars and ConCommands of this addon for server
     - 0 = Off, 1 = Rebuild only, 2 = Delete and rebuild
     - Default: 2
   - If it's active then you can no longer save or change playlist files in the community folder. This is to prevent confusion and data loss on game start.
-  - Also see: [Cummunity submissions](http://steamcommunity.com/workshop/filedetails/discussion/246756300/537402115092833733/)
+  - Also see: [Community submissions](http://steamcommunity.com/workshop/filedetails/discussion/246756300/537402115092833733/)
 
 - `sv_streamradio_url_whitelist_enable 0/1`
   - Enables the Stream URL whitelist. When enabled only URLs listed in playlists can be played.
