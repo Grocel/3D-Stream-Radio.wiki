@@ -2,7 +2,9 @@ The 3D Stream Radio addon has an official integration for the CFC Client HTTP Wh
 
 CFC Client HTTP Whitelist (in short "CFC Whitelist") is a third party addon for protection against potential or dangerous HTTP requests. It works similar to the built-in whitelist, but it has more features in general. The radio addon does not and MUST NOT change CFC Whitelist's settings. So please refer to the documentation of the CFC Whitelist addon if you need to change something about it.
 
-# How does it play together with the built-in whitelist.
+# FAQ
+
+## How does it play together with the built-in whitelist?
 By default having this CFC Whitelist addon installed will disable the built-in whitelist, unless the ConVar `sv_streamradio_url_whitelist_enable_on_cfcwhitelist` has been set to 1. This is to ensure there are no usability hiccups around the whitelisting.
 
 In general both can coexist. But having both active could produce difficult to understand whitelist blocking behavior to the user.
