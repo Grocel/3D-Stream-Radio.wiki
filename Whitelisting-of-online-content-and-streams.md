@@ -4,7 +4,7 @@ The whitelist protects connected clients from streaming malicious content from a
 # Whitelisting FAQ
 
 ## What does it protect against?
-This protection will help against these threats, but limited to:
+This protection will help against these threats, but not limited to:
 
 - IP Grabbers, an attack vector used for DDoS attacks on clients.
 - Malware that could abuse a vulnerability in GMod or the BASS sound engine.
