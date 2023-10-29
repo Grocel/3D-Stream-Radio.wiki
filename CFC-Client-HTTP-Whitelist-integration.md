@@ -4,6 +4,16 @@ CFC Client HTTP Whitelist (in short "CFC Whitelist") is a third party addon for 
 
 # FAQ
 
+## What does it protect against?
+This protection will help against these (not limited to) threats:
+
+- IP Grabbers, a preparatory attack vector used for subsequent DDoS attacks on clients.
+- Malware that could abuse a vulnerability in GMod or the BASS sound engine.
+- Unwanted, inappropriate or even illegal content.
+- Other untrustworthy sources.
+
+The CFC Whitelist protection applies to this radio addon AND any other addon you might have installed.
+
 ## How does it play together with the built-in whitelist?
 By default having this CFC Whitelist addon installed will disable the built-in whitelist, unless the ConVar `sv_streamradio_url_whitelist_enable_on_cfcwhitelist` has been set to 1. This is to ensure there are no usability hiccups around the whitelisting.
 
