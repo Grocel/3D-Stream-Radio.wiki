@@ -14,7 +14,7 @@ This protection will help against these (not limited to) threats:
 The built-in protection only applies to this radio addon, not any other addon you might have installed.
 
 ## When is the whitelist active?
-The whitelist is multiplayer only. It is active on listen server and dedicated server.
+The whitelist is multiplayer only. It is active on listen servers and dedicated servers. It only applies for online URLs (e.g. `https://...`). For local file paths it is NOT active, because there are no external HTTP requests to be send.
 
 ## Who can change the whitelist?
 Only admins on the server can change it for their server. This includes adding, deleting or changing entries. This also works for included stock playlist entries.
