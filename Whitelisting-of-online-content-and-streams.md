@@ -4,12 +4,14 @@ The whitelist protects connected clients from streaming malicious content from a
 # Whitelisting FAQ
 
 ## What does it protect against?
-This protection will help against these threats, but not limited to:
+This protection will help against these (not limited to) threats:
 
-- IP Grabbers, an attack vector used for DDoS attacks on clients.
+- IP Grabbers, a preparatory attack vector used for subsequent DDoS attacks on clients.
 - Malware that could abuse a vulnerability in GMod or the BASS sound engine.
 - Unwanted, inappropriate or even illegal content.
 - Other untrustworthy sources.
+
+The built-in protection only applies to this radio addon, not any other addon you might have installed.
 
 ## Who can change the whitelist?
 Only admins on the server can change it for their server. This includes adding, deleting or changing entries, including stock ones.
@@ -35,7 +37,7 @@ Yes, but I would not recommend to do so. The ConVar is: `sv_streamradio_url_whit
 No, I will not remove it from this addon. It is here to stay. Please don't ask me to have it removed, even if you got issues.
 
 ## What is CFC Client HTTP Whitelist?
-CFC Client HTTP Whitelist (in short "CFC Whitelist") is a third party addon for protection against potential or dangerous HTTP requests. The radio addon does not ship with this addon, but it officially supports CFC Whitelist. The radio addon does not and MUST NOT change CFC Whitelist's settings. So please refer to the documentation of the CFC Whitelist addon if you need to change something about it.
+CFC Client HTTP Whitelist (in short "CFC Whitelist") is a third party addon for protection against potential or dangerous HTTP requests. It applies its protection on every addon you might have installed, not this radio addon. This radio addon does not ship with this security addon, but it officially supports it. The radio addon does not and MUST NOT change CFC Whitelist's settings. So please refer to the documentation of the CFC Whitelist addon if you need to change something about it.
 
 ## Does it work with CFC Client HTTP Whitelist?
 Yes.
