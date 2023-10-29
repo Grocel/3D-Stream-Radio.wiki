@@ -17,7 +17,7 @@ The CFC Whitelist protection applies to this radio addon AND any other addon you
 ## How does it play together with the built-in whitelist?
 By default having this CFC Whitelist addon installed will disable the built-in whitelist, unless the ConVar `sv_streamradio_url_whitelist_enable_on_cfcwhitelist` has been set to 1. This is to ensure there are no usability hiccups around the whitelisting.
 
-In general both can coexist. But having both active could produce difficult to understand whitelist blocking behavior to the user.
+In general both can coexist. But having both active could produce difficult to understand whitelist blocking behavior to the user. Both cases are safe to use.
 
 ## Who can change the whitelist?
 Differently to the built-in whitelist, the client can change them on their own in-game, but only for themselves. Their changes will not affect other clients.
