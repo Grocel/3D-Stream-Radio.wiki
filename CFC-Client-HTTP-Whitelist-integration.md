@@ -20,7 +20,7 @@ By default having this CFC Whitelist addon installed will disable the built-in w
 In general both can coexist. But having both active could produce difficult to understand whitelist blocking behavior to the user. Both cases are safe to use.
 
 ## When is CFC Whitelist active?
-The CFC Whitelist always active as long it is installed. It only applies for online URLs (e.g. `https://...`). For local file paths it is NOT active, because there are no external HTTP requests to be send.
+The CFC Whitelist always active as long it is installed. It can not be turned off. It only applies for online URLs (e.g. `https://...`). For local file paths it is NOT active, because there are no external HTTP requests to be send.
 
 ## Who can change the whitelist?
 Differently to the built-in whitelist, the client can change them on their own in-game, but only for themselves. Their changes will not affect other clients.
