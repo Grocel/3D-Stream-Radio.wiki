@@ -1,4 +1,4 @@
-This addon has an integrated whitelist which is enabled by default. It is based on the installed whitelist on the server.
+The 3D Stream Radio addon has an integrated whitelist which is enabled by default. It is based on the installed whitelist on the server.
 The whitelist protects connected clients from streaming malicious content from arbitrarily URLs.
 
 # Whitelisting FAQ
