@@ -31,7 +31,7 @@ Admins can still configure the whitelist that is loaded to the clients on server
 Yes, it does.
 
 ## Can this be disabled?
-No, it can't and shouldn't.
+No, it can't and you shouldn't. If the server has it, you have it too.
 
 ## Does the radio ship with CFC Whitelist?
 No, you would need to download it from there: https://github.com/CFC-Servers/cfc_cl_http_whitelist
