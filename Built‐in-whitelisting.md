@@ -1,0 +1,60 @@
+This addon has an integrated whitelist which is enabled by default. It is based on the installed whitelist on the server.
+The whitelist protects connected clients from streaming malicious content from arbitrarily URLs.
+
+# FAQ
+
+## What does it protect against?
+This protection will help against these threats, but limited to:
+
+- IP Grabbers, an attack vector used for DDoS attacks on clients.
+- Malware that could abuse a vulnerability in GMod or the BASS sound engine.
+- Unwanted, inappropriate or even illegal content.
+- Other untrustworthy sources.
+
+## Who can change the whitelist?
+Only admins on the server can change it for their server. This includes adding, deleting or changing entries, including stock ones.
+
+### CFC Client HTTP Whitelist
+In addition when the CFC Client HTTP Whitelist is installed, the client can change the settings for their own client. Please refer to the documentation of that addon for details. Server owners can put additional server level whitelist entries in this CFC Client HTTP Whitelist as well.
+
+## How to change the whitelist
+You change it by editing the playlist files.
+
+This can be done in these ways:
+- Use playlist editor Changes apply immediately.
+- Use the quick whitelist options. Changes apply immediately.
+- Edit the playlists manually. Changes do not apply immediately. Needs `sv_streamradio_url_whitelist_reload` to be run or a server restart to take effect.
+
+## Does it support wildcards or patterns?
+No, it doesn't. It only supports direct URL entries. Please use CFC Client HTTP Whitelist, if you need more advanced whitelisting features.
+
+## Can this be disabled?
+Yes, but I would not recommend to do so. The ConVar is: `sv_streamradio_url_whitelist_enable 0/1`
+
+## Will I remove the whitelisting from this addon?
+No, I will not remove it from this addon. It is here to stay. Please don't ask me to have it removed, even if you got issues.
+
+## What is CFC Client HTTP Whitelist?
+CFC Client HTTP Whitelist (in short "CFC Whitelist") is a third party addon for protection against potential or dangerous HTTP requests. The radio addon does not ship with this addon, but it officially supports CFC Whitelist. The radio addon does not and MUST NOT change CFC Whitelist's settings. So please refer to the documentation of the CFC Whitelist addon if you need to change something about it.
+
+## Does it work with CFC Client HTTP Whitelist?
+Yes.
+
+## Does it work without CFC Client HTTP Whitelist?
+Yes.
+
+## Does it interfere with CFC Client HTTP Whitelist in any other way?
+No, it does not. However when "CFC Client HTTP Whitelist" is installed, the addon will checks all requests against the CFC Client HTTP Whitelist too. If the CFC Whitelist passes an URL it will also pass the built-in whitelisting.
+
+If CFC does not pass an URL or a request, it will result in a different error code right away. In this case please refer to the documentation of the CFC Whitelist addon if you need to change something about it.
+
+## How are the checks done?
+Only online sources will be checked. It is prioritized like this:
+
+### Without CFC Client HTTP Whitelist installed
+The client will ask the server if it is in a playlist file. Don't worry, results are cached on client and server.
+
+### With CFC Client HTTP Whitelist installed
+1. The client will check it against CFC Client HTTP Whitelist. It gives a pass when CFC Whitelist allows the request.
+2. The client will ask the server if it is in a playlist file. Don't worry, results are cached on client and server.
+3. The client will check it against CFC Client HTTP Whitelist again, but on an internal level before the actual HTTP/Streaming request.
