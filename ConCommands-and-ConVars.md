@@ -29,9 +29,6 @@ This list below description the ConVars and ConCommands of this addon for server
 
 - `sv_streamradio_url_whitelist_reload`
   - Reloads the whitelist from installed playlists.
-  - See [Whitelisting of online content and streams](https://github.com/Grocel/3D-Stream-Radio/wiki/Whitelisting-of-online-content-and-streams) for details.
-
-
 
 ## Client
 
@@ -93,11 +90,15 @@ This list below description the ConVars and ConCommands of this addon for server
   - Also see: [Cummunity submissions](http://steamcommunity.com/workshop/filedetails/discussion/246756300/537402115092833733/)
 
 - `sv_streamradio_url_whitelist_enable 0/1`
-  - Disables or enables the Stream URL whitelist. When enabled only URLs listed in playlists can be played.
-    - 1 = Enable, 0 = Disable
+  - Enables the Stream URL whitelist. When enabled only URLs listed in playlists can be played.
+    - 0 = Disable, 1 = Enable
     - Default: 1
   - **DATA SECURITY: Keep it enabled for better server security. Only turn it off if you know what you are doing!**
-  - See [Whitelisting of online content and streams](https://github.com/Grocel/3D-Stream-Radio/wiki/Whitelisting-of-online-content-and-streams) for details.
+
+- `sv_streamradio_url_whitelist_enable_on_cfcwhitelist 0/1`
+  - Enables built-in Stream URL whitelist even if 'CFC Client HTTP Whitelist' is installed and 'sv_streamradio_url_whitelist_enable' is on. Otherwise built-in whitelist stays inactive as long CFC's one is active.
+    - 0 = Disable, 1 = Enable
+    - Default: 0
 
 ## Client
 
