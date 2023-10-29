@@ -1,9 +1,9 @@
 This list below description the ConVars and ConCommands of this addon for server and client. Using them requires you to know how to use the console of source games. All server side commands are admin only and have to be entered on the server via direct access, remote tools, RCON or admin mods.
 
 
-## ConCommands
+# ConCommands
 
-### Server
+## Server
 
 - `sv_streamradio_cacheclear`
   - Clears the file cache on the server side.
@@ -33,7 +33,7 @@ This list below description the ConVars and ConCommands of this addon for server
 
 
 
-### Client
+## Client
 
 - `cl_streamradio_playlisteditor`
   - Opens the playlist editor.
@@ -43,7 +43,7 @@ This list below description the ConVars and ConCommands of this addon for server
 - `cl_streamradio_cacheclear`
   - Clears the file cache on the client side.
 
-### Shared
+## Shared
 
 - `debug_streamradio_dump_nwstringtable`
   - Dumps the network string table in context to the addon.
@@ -59,11 +59,9 @@ This list below description the ConVars and ConCommands of this addon for server
 - `info_streamradio_playlist_filesystem_list`
   - Shows a list of loaded playlist filesystems.
 
-___
+# ConVars
 
-## ConVars
-
-### Server
+## Server
 
 - `sbox_maxstreamradio <number>`
   - Set the maximum count of radios that can be spawned per player.
@@ -101,7 +99,7 @@ ___
   - **DATA SECURITY: Keep it enabled for better server security. Only turn it off if you know what you are doing!**
   - See [Whitelisting of online content and streams](https://github.com/Grocel/3D-Stream-Radio/wiki/Whitelisting-of-online-content-and-streams) for details.
 
-### Client
+## Client
 
 - `cl_streamradio_bass3_enable 0/1`
   - When set to 1, it uses GM_BASS3 if installed on client and allowed on the server.
