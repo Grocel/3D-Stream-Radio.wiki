@@ -29,6 +29,7 @@ This list below description the ConVars and ConCommands of this addon for server
 
 - `sv_streamradio_url_whitelist_reload`
   - Reloads the whitelist from installed playlists.
+  - See [https://github.com/Grocel/3D-Stream-Radio/wiki/Whitelisting-of-online-content-and-streams](Whitelisting of online content and streams) for details.
 
 ### Client
 
@@ -96,6 +97,7 @@ ___
     - 1 = Enable, 0 = Disable
     - Default: 1
   - **DATA SECURITY: Keep it enabled for better server security. Only turn it off if you know what you are doing!**
+  - See [https://github.com/Grocel/3D-Stream-Radio/wiki/Whitelisting-of-online-content-and-streams](Whitelisting of online content and streams) for details.
 
 ### Client
 
