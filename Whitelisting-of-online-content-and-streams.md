@@ -54,9 +54,9 @@ Yes.
 Yes.
 
 ## Does it interfere with CFC Client HTTP Whitelist in any other way?
-No, it does not. However when "CFC Client HTTP Whitelist" is installed, the addon will checks all requests against the CFC Client HTTP Whitelist too. If the CFC Whitelist passes an URL it will also pass the built-in whitelisting.
+No, it does not. However when "CFC Client HTTP Whitelist" is installed, the addon will checks all requests against the CFC Client HTTP Whitelist too. If the CFC Whitelist passes an URL it will also skip and pass the built-in whitelisting.
 
-If CFC does not pass an URL or a request, it will result in a different error code right away. In this case please refer to the documentation of the CFC Whitelist addon if you need to change something about it.
+If it doesn't pass it will check the built-in whitelisting, which is probably not consistent with CFC Whitelist. If it doesn't pass add the URL you want to whitelist to both whitelist systems. You may want to refer to the documentation of the CFC Whitelist addon.
 
 ## How are the checks done?
 Only online sources will be checked. It is prioritized like this:
