@@ -37,7 +37,7 @@ No, it can't and shouldn't.
 No, you would need to download it from there: https://github.com/CFC-Servers/cfc_cl_http_whitelist
 
 ## Will I remove or bypass CFC Whitelist?
-No! Never. This is simply not an option. It would condensed as backdooring and therefore malicious by nature. It is also impossible to do.
+No! Never. This is simply not an option. It would condensed as backdooring and therefore malicious by nature. It is also impossible to do so.
 Don't ask me to change something about this unless you want to risk to be permanently blocked/banned from my comment sections!
 
 ## How are the checks done?
