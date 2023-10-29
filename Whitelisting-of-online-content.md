@@ -1,6 +1,8 @@
 The 3D Stream Radio addon has an integrated whitelist which is enabled by default. It is based on the installed whitelist on the server.
 The whitelist protects connected clients from streaming malicious content from arbitrarily URLs.
 
+This is not to be confused with [CFC Client HTTP Whitelist](https://github.com/Grocel/3D-Stream-Radio/wiki/CFC-Client-HTTP-Whitelist-integration), which is a separate security addon this addon also supports.
+
 # Whitelisting FAQ
 
 ## What does it protect against?
