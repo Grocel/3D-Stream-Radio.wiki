@@ -41,4 +41,4 @@ No! Never. This is simply not an option. It would condensed as backdooring and t
 Don't ask me to change something about this unless you want to risk to be permanently blocked/banned from my comment sections!
 
 ## How are the checks done?
-Only online URLs (e.g. `https://...`) will be checked. The client will requested URL against its whitelist configured via CFC Whitelist the addon. This happens for each and every online request an radio entity attempts to send.
+Only online URLs (e.g. `https://...`) will be checked. The client will requested URL against its whitelist configured via CFC Whitelist the addon. This happens before each and every online request an radio entity attempts to send.
