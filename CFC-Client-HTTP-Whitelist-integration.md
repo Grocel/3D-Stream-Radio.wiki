@@ -33,6 +33,12 @@ Yes, it does.
 ## Can this be disabled?
 No, it can't and shouldn't.
 
+## Does the radio ship with CFC Whitelist?
+No, you would need to download it from there: https://github.com/CFC-Servers/cfc_cl_http_whitelist
+
 ## Will I remove or bypass CFC Whitelist?
 No! Never. This is simply not an option. It would condensed as backdooring and therefore malicious by nature. It is also impossible to do.
 Don't ask me to change something about this unless you want to risk to be permanently blocked/banned from my comment sections!
+
+## How are the checks done?
+Only online sources will be checked. The client will requested URL against its whitelist configured via CFC Whitelist the addon. This happens for each and every request an radio entity attempts to send.
