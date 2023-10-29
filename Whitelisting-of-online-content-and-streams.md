@@ -1,7 +1,7 @@
 This addon has an integrated whitelist which is enabled by default. It is based on the installed whitelist on the server.
 The whitelist protects connected clients from streaming malicious content from arbitrarily URLs.
 
-# FAQ
+# Whitelisting FAQ
 
 ## What does it protect against?
 This protection will help against these threats, but limited to:
