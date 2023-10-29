@@ -27,3 +27,12 @@ Differently to the built-in whitelist, the client can change them on their own i
 
 Admins can still configure the whitelist that is loaded to the clients on server join. However it is a little more difficult to do so, as CFC Whitelist has no in game controls for that. Please refer its documentation if you need to know more about this.
 
+## Does it support wildcards or patterns?
+Yes, it does.
+
+## Can this be disabled?
+No, it can't and shouldn't.
+
+## Will I remove or bypass CFC Whitelist?
+No! Never. This is simply not an option. It would condensed as backdooring and therefore malicious by nature. It is also impossible to do.
+Don't ask me to change something about this unless you want to risk to be permanently blocked/banned from my comment sections!
