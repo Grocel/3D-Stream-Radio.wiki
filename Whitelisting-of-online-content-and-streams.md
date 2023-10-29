@@ -13,6 +13,9 @@ This protection will help against these (not limited to) threats:
 
 The built-in protection only applies to this radio addon, not any other addon you might have installed.
 
+## When is the whitelist active?
+The whitelist is multiplayer only. It is active on listen server and dedicated server.
+
 ## Who can change the whitelist?
 Only admins on the server can change it for their server. This includes adding, deleting or changing entries. This also works for included stock playlist entries.
 
@@ -30,13 +33,14 @@ In addition when the CFC Client HTTP Whitelist is installed, the client can chan
 Remember playlist entries added to the radio addon, do not and can not extend the whitelist from the CFC addon. 
 
 ## Does it support wildcards or patterns?
-No, it doesn't. It only supports direct URL entries. Please use CFC Client HTTP Whitelist, if you need more advanced whitelisting features. Make sure you have read its documentation before using it.
+No, it doesn't. It only supports direct URL entries. Please use CFC Client HTTP Whitelist if you need more advanced whitelisting features. Make sure you have read its documentation before using it.
 
 ## Can this be disabled?
-Yes, but I would not recommend to do so. The ConVar is: `sv_streamradio_url_whitelist_enable 0/1`
+Yes, but I would not recommend to do so. The ConVar is: `sv_streamradio_url_whitelist_enable 0/1` (Server/Admin only)
+The client can NOT disable it for them selfies.
 
 ## Will I remove the whitelisting from this addon?
-No, I will not remove it from this addon. It is here to stay. Please don't ask me to have it removed, even if you got issues.
+No, I will not remove it from this addon. It is here to stay. Please don't ask me to have it removed. If you got issues, properly report them and I will see if I can take care of them.
 
 ## What is CFC Client HTTP Whitelist?
 CFC Client HTTP Whitelist (in short "CFC Whitelist") is a third party addon for protection against potential or dangerous HTTP requests. It applies its protection on every addon you might have installed, not this radio addon. This radio addon does not ship with this security addon, but it officially supports it. The radio addon does not and MUST NOT change CFC Whitelist's settings. So please refer to the documentation of the CFC Whitelist addon if you need to change something about it.
