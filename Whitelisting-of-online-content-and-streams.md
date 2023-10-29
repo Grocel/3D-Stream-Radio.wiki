@@ -11,7 +11,7 @@ This protection will help against these (not limited to) threats:
 - Unwanted, inappropriate or even illegal content.
 - Other untrustworthy sources.
 
-The built-in protection only applies to this radio addon, not any other addon you might have installed.
+The built-in protection applies to this radio addon only, not any other addon you might have installed.
 
 ## When is the whitelist active?
 The whitelist is multiplayer only. It is active on listen servers and dedicated servers. It only applies for online URLs (e.g. `https://...`). For local file paths it is NOT active, because there are no external HTTP requests to be send.
