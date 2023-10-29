@@ -16,6 +16,9 @@ The built-in protection applies to this radio addon only, not any other addon yo
 ## When is the whitelist active?
 The whitelist is multiplayer only. It is active on listen servers and dedicated servers. It only applies for online URLs (e.g. `https://...`). For local file paths it is NOT active, because there are no external HTTP requests to be send.
 
+### CFC Client HTTP Whitelist
+When the CFC Client HTTP Whitelist is installed the builtin whitelist is disabled, unless ConVar `sv_streamradio_url_whitelist_enable_on_cfcwhitelist` has been set to 1.
+
 ## Who can change the whitelist?
 Only admins on the server can change it for their server. This includes adding, deleting or changing entries. This also works for included stock playlist entries.
 
