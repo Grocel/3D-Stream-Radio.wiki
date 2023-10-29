@@ -38,6 +38,6 @@ The client can NOT disable it for them-selves.
 No, I will not remove it from this addon. It is here to stay. Please don't ask me to have it removed. If you got issues, properly report them and I will see if I can take care of them.
 
 ## How are the checks done?
-Only online URLs (e.g. `https://...`) will be checked. The client will ask the server if it is in a playlist file. Don't worry, results are cached on client and server to ease on in-game networking traffic. The checks happen for each and every online request an radio entity attempts to send.
+Only online URLs (e.g. `https://...`) will be checked. The client will ask the server if it is in a playlist file. Don't worry, results are cached on client and server to ease on in-game networking traffic. The checks happen before each and every online request an radio entity attempts to send.
 
 
