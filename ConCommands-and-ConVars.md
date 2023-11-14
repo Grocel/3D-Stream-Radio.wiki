@@ -100,6 +100,11 @@ This list below description the ConVars and ConCommands of this addon for server
     - 0 = Disable, 1 = Enable
     - Default: 0
 
+- `sv_streamradio_url_whitelist_trust_admin_radios 0/1`
+  - Trust Stream URLs from radios owned by admins. Skips built-in whitelist checks for admin radios.
+    - 0 = No, 1 = Yes
+    - Default: 1
+
 ## Client
 
 - `cl_streamradio_bass3_enable 0/1`
