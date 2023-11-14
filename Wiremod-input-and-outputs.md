@@ -166,7 +166,7 @@ This list below will tell you about the functionalities of the Wiremod input and
   - Returns the sound level, it goes from 0 to 1.
   - In the GMod Wiki there are some tips for further processing the sound level value.
 
-### Wirelink
+### Wirelink and E2
 
 The radio entity supports Wirelinks, including the entity:wirelink() function in E2.
 
