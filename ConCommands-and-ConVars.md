@@ -77,7 +77,7 @@ This list below description the ConVars and ConCommands of this addon for server
     - Default: 5
   - _Needs gm_bass3 installed on the server to work._
 
-- `sv_streamradio_playlist_filesystem_backlist <list>`
+- `sv_streamradio_playlist_filesystem_blacklist <list>`
   - Set the list playlist filesystems to be disabled by type, name or id. Empty by default.
   - Entries are seperated by pipe ('|') or comma (',').
   - Enter `info_streamradio_playlist_filesystem_list` for details.
